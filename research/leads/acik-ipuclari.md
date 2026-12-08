@@ -11,7 +11,9 @@
 | L7 | Gülsüm doğum yeri Yukarı Mah. | Hamza Ali ile farklı mahalle → komşu mahalle evliliği | bilgi | 1881–1905 kütükte baba adı → kendi soyu araştırılabilir |
 | L8 | Pavlu idari statüsü | Kaza statüsünün başlangıcı kaynaklarda tutarsız (16. yy sonu vs. daha geç) | C | Katalogda defter başlıkları (`tâbi-i ...`) |
 | L9 | Erenler'de Yakup/Hasan homonimi | Hafız Yakup Şükrü (1865–1915), babası Hasan Ali Efendi (nüfus kâtibi, ö. 1878); bizim Yakup (~1888) / Hasan (~1857) ile tarih uyumsuz | uyarı | Bağ kurma; 1881–1905 kütükte baba adını karşılaştır |
-| L10 | NFS.d 3234–3237 | Pavlu'nun hangi defterde olduğu bilinmiyor | D | 3234 fihristi (Mi=1..5) |
+| L10 | NFS.d 3234–3237 | ✅ Katalog özeti: Pavlu **NFS.d 3234**'te (Isparta, Pavlu, Cebel, Kartoz, Kesme, Eğirdir) | katalog | Fihristte sayfa aralığı |
+| L11 | "Pavlu" homonimleri | Bolu sancağında **Pavlu kazası** var (NFS.d 717, 722–725, 9892–9925): **bizim değil**. Trakya, Ziştovi ve Niğde'de de Pavlu var. | uyarı | Daima "Hamid / Isparta / Konya" başlığını kontrol et |
+| L12 | Temettuat yeri | `ML.VRD.TMT.d`'de "Pavlu" çıkmadı; `KK.d 6089` "Pavlu kazası temettuat defteri" | D | İlk pozda mufassal mı kontrol |
 
 ## Aileye sorulacaklar
 - Demiray'lar İstanbul'a nereden gelmiş? Hasan Demiray'ın anne-babası kim?
